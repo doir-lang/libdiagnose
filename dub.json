@@ -8,7 +8,7 @@
     "dependencies": {
         "libfp": {
             "repository": "git+https://github.com/doir-lang/libfp.git",
-            "version": "8e70b86a1b8ced0236b085fbf3bcb2c2a5788aa1"
+            "version": "8979c94e32829db1f6a0c3ca50456296c8474c3d"
         }
     },
     "dflags-ldc": ["-betterC", "-checkaction=C"],
