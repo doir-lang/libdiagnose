@@ -19,6 +19,14 @@
             "targetType": "staticLibrary"
         },
         {
+            "name": "example",
+            "targetType": "executable",
+            "targetName": "diagnose-example",
+            "mainSourceFile": "examples/example.d",
+            "sourcePaths": ["source", "examples"],
+            "importPaths": ["source", "examples"]
+        },
+        {
             "name": "unittest",
             "targetType": "executable",
             "targetName": "diagnose-test",
