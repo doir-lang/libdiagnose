@@ -5,6 +5,7 @@ module runner;
 private alias modules = imported!"std.meta".AliasSeq!(
 	"diagnose.source_location",
 	"diagnose.diagnostics",
+	"diagnose.render",
 );
 
 private int runEveryTest() {
